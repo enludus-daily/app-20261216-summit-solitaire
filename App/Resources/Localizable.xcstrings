@@ -381,6 +381,16 @@
         }
       }
     },
+    "今日から連続をはじめよう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start a streak today"
+          }
+        }
+      }
+    },
     "今日の山": {
       "localizations": {
         "en": {
@@ -416,7 +426,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pushed on"
+            "value": "No rest"
           }
         }
       }
@@ -551,12 +561,12 @@
         }
       }
     },
-    "吹雪（%lld 段目）": {
+    "吹雪 %lld 段": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blizzard (ledge %lld)"
+            "value": "Ice ledge %lld"
           }
         }
       }
@@ -1011,22 +1021,22 @@
         }
       }
     },
-    "霧（右）": {
+    "霧・右": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fog (right)"
+            "value": "Fog right"
           }
         }
       }
     },
-    "霧（左）": {
+    "霧・左": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fog (left)"
+            "value": "Fog left"
           }
         }
       }

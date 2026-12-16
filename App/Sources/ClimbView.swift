@@ -200,11 +200,13 @@ struct ClimbView: View {
                 if climb.weather.kind == .fogLeft || climb.weather.kind == .fogRight {
                     FogBank(left: climb.weather.kind == .fogLeft, size: proxy.size, top: m.cliffTop - 10)
                         .transition(.opacity)
+                        .zIndex(20)
                 }
                 // 吹雪のすじ
                 if climb.weather.kind == .blizzard {
                     BlizzardStreaks(size: proxy.size)
                         .transition(.opacity)
+                        .zIndex(20)
                 }
             }
         }
@@ -319,7 +321,8 @@ struct ClimbView: View {
                         .minimumScaleFactor(0.7)
                 }
                 .foregroundStyle(Theme.ink)
-                .frame(maxWidth: .infinity, minHeight: 62)
+                .frame(width: wide ? 120 : 88)
+                .frame(minHeight: 62)
                 .snowSlab()
             }
             .buttonStyle(PressStyle())
@@ -464,6 +467,7 @@ struct ResultPanel: View {
                         stat("体力", "\(climb.state.stamina)/\(model.stage.stamina)")
                         stat("いちばんの連続", "\(climb.state.bestCombo)")
                         stat("山小屋", climb.state.rested ? LocalizedStringKey("休んだ") : LocalizedStringKey("休まず"))
+                            .lineLimit(1)
                     }
                     hint
                 } else {

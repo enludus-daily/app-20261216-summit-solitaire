@@ -184,7 +184,8 @@ struct WideFrame<Content: View>: View {
 
     var body: some View {
         GeometryReader { proxy in
-            let size = CGSize(width: 900, height: 640)
+            // 画面と同じ縦横の比で、幅 900 の広い画面として描いて縮める（下を空けない）
+            let size = CGSize(width: 900, height: 900 * proxy.size.height / max(1, proxy.size.width))
             let scale = proxy.size.width / size.width
             content()
                 .environment(\.horizontalSizeClass, .regular)

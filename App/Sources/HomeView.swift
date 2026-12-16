@@ -96,7 +96,7 @@ struct HomeView: View {
                 }
                 HStack {
                     Label {
-                        Text("連続 \(streak) 日")
+                        Text(streak > 0 ? LocalizedStringKey("連続 \(streak) 日") : LocalizedStringKey("今日から連続をはじめよう"))
                             .monospacedDigit()
                     } icon: {
                         Image(systemName: "flame.fill").foregroundStyle(Theme.jacketOrange)

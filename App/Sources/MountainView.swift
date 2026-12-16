@@ -381,9 +381,9 @@ extension Weather {
     var title: LocalizedStringKey {
         switch kind {
         case .clear: "晴れ"
-        case .fogLeft: "霧（左）"
-        case .fogRight: "霧（右）"
-        case .blizzard: "吹雪（\(row + 1) 段目）"
+        case .fogLeft: "霧・左"
+        case .fogRight: "霧・右"
+        case .blizzard: "吹雪 \(row + 1) 段"
         }
     }
 
