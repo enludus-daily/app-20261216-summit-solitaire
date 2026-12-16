@@ -12,6 +12,7 @@ struct HomeView: View {
         ZStack {
             Theme.sky().ignoresSafeArea()
             HomeRidge().ignoresSafeArea()
+            VStack(spacing: 0) {
             ScrollView {
                 VStack(alignment: .leading, spacing: Theme.gapL) {
                     top
@@ -34,7 +35,8 @@ struct HomeView: View {
                 .padding(.bottom, 16)
             }
             .scrollIndicators(.hidden)
-            .safeAreaInset(edge: .bottom, spacing: 0) { playBar }
+            playBar
+            }
         }
     }
 
@@ -278,9 +280,9 @@ struct MiniPeak: View {
             m.addLine(to: CGPoint(x: w * 0.5, y: h * 0.12))
             m.addLine(to: CGPoint(x: w, y: h))
             m.closeSubpath()
-            ctx.fill(m, with: .color(dim ? Theme.snowShade : Theme.rock))
+            ctx.fill(m, with: .color(dim ? Theme.snowShade : Color(hex: 0x7A7499)))
             // 雪（星が多いほど下まで白い）
-            let snowLine = 0.32 + 0.16 * CGFloat(stars)
+            let snowLine = 0.42 + 0.12 * CGFloat(stars)
             var cap = Path()
             cap.move(to: CGPoint(x: w * 0.5, y: h * 0.12))
             cap.addLine(to: CGPoint(x: w * (0.5 + 0.5 * snowLine), y: h * (0.12 + 0.88 * snowLine)))

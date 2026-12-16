@@ -58,40 +58,44 @@ struct ClimbView: View {
     // MARK: - 上
 
     private var header: some View {
-        HStack(alignment: .top, spacing: 10) {
-            Button { dismiss() } label: {
-                Image(systemName: "chevron.left")
-                    .font(.system(size: 16, weight: .bold))
-                    .foregroundStyle(Theme.ink)
-                    .frame(width: 40, height: 40)
-                    .snowSlab(radius: 20)
-            }
-            .accessibilityLabel(Text("もどる"))
-            .accessibilityIdentifier("climb.back")
-            VStack(alignment: .leading, spacing: 2) {
-                Text(stage.isDaily ? LocalizedStringKey("今日の山") : LocalizedStringKey("第 \(stage.id) 山"))
-                    .font(Theme.label(12, weight: .bold))
-                    .foregroundStyle(Theme.dawnDeep)
-                Text(verbatim: stage.displayName(locale))
-                    .font(Theme.title(wide ? 24 : 20))
-                    .foregroundStyle(Theme.ink)
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .top, spacing: 10) {
+                Button { dismiss() } label: {
+                    Image(systemName: "chevron.left")
+                        .font(.system(size: 16, weight: .bold))
+                        .foregroundStyle(Theme.ink)
+                        .frame(width: 40, height: 40)
+                        .snowSlab(radius: 20)
+                }
+                .accessibilityLabel(Text("もどる"))
+                .accessibilityIdentifier("climb.back")
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(stage.isDaily ? LocalizedStringKey("今日の山") : LocalizedStringKey("第 \(stage.id) 山"))
+                        .font(Theme.label(12, weight: .bold))
+                        .foregroundStyle(Theme.dawnDeep)
+                    Text(verbatim: stage.displayName(locale))
+                        .font(Theme.title(wide ? 24 : 19))
+                        .foregroundStyle(Theme.ink)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                    HStack(alignment: .firstTextBaseline, spacing: 4) {
+                        Text(verbatim: "\(Stage.altitude(steps: climb.state.height).formatted()) m")
+                            .font(Theme.title(17))
+                            .monospacedDigit()
+                            .contentTransition(.numericText())
+                            .foregroundStyle(Theme.ink)
+                        Text(verbatim: "/ \(stage.summitAltitude.formatted()) m")
+                            .font(Theme.label(12, weight: .bold))
+                            .monospacedDigit()
+                            .foregroundStyle(Theme.inkSoft)
+                    }
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
-                HStack(spacing: 6) {
-                    Text(verbatim: "\(Stage.altitude(steps: climb.state.height).formatted()) m")
-                        .font(Theme.title(16))
-                        .monospacedDigit()
-                        .contentTransition(.numericText())
-                        .foregroundStyle(Theme.ink)
-                    Text(verbatim: "/ \(stage.summitAltitude.formatted()) m")
-                        .font(Theme.label(13, weight: .bold))
-                        .monospacedDigit()
-                        .foregroundStyle(Theme.inkSoft)
                 }
-                stamina
+                .frame(maxWidth: .infinity, alignment: .leading)
+                forecast
             }
-            Spacer(minLength: 4)
-            forecast
+            stamina
         }
     }
 
@@ -105,13 +109,15 @@ struct ClimbView: View {
             ForEach(0..<stage.stamina, id: \.self) { i in
                 Capsule()
                     .fill(i < climb.state.stamina ? (climb.state.stamina * 2 >= stage.stamina ? Theme.jacketOrange : Theme.dawn) : Theme.ink.opacity(0.15))
-                    .frame(width: wide ? 9 : 6, height: 12)
+                    .frame(maxWidth: wide ? 14 : 10, minHeight: 10, maxHeight: 10)
             }
             Text("体力 \(climb.state.stamina)")
-                .font(Theme.label(12, weight: .bold))
+                .font(Theme.label(12, weight: .heavy))
                 .monospacedDigit()
                 .foregroundStyle(Theme.ink)
-                .padding(.leading, 2)
+                .fixedSize()
+                .padding(.leading, 4)
+            Spacer(minLength: 0)
         }
         .accessibilityElement(children: .combine)
     }
@@ -128,7 +134,7 @@ struct ClimbView: View {
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
                 }
-                .frame(width: wide ? 84 : 66, height: wide ? 64 : 54)
+                .frame(width: wide ? 84 : 58, height: wide ? 64 : 52)
                 .snowSlab(radius: Theme.radiusS)
                 .phaseAnimator([1.0, 1.18, 1.0], trigger: model.weatherPulse) { v, scale in v.scaleEffect(scale) }
                 if app.settings.showForecast {
@@ -144,7 +150,7 @@ struct ClimbView: View {
                             .lineLimit(1)
                             .minimumScaleFactor(0.6)
                     }
-                    .frame(width: wide ? 84 : 66, height: wide ? 64 : 54)
+                    .frame(width: wide ? 84 : 58, height: wide ? 64 : 52)
                     .woodSlab(radius: Theme.radiusS)
                     .accessibilityElement(children: .combine)
                     .accessibilityIdentifier("climb.forecast")

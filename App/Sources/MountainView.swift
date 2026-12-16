@@ -13,7 +13,7 @@ struct BoardMetrics {
         self.size = size
         // 幅いっぱいに 7 枚。縦に入らないときだけ縮める（崖の高さが盤の 6 割まで）
         let byWidth = (size.width - 8) / 7
-        let byHeight = (size.height * 0.6) / (1.36 + 4 * 0.5) + 3
+        let byHeight = (size.height * 0.56) / (1.36 + 4 * 0.5) + 3
         spacing = max(30, min(maxCard, byWidth, byHeight))
         cardW = spacing - 3
         cardH = cardW * 1.36
@@ -31,22 +31,17 @@ struct BoardMetrics {
         return CGPoint(x: x, y: y)
     }
 
-    /// 登山道（崖の上から頂上まで、右へ左へ折り返す）
+    /// 頂上
+    var peak: CGPoint { CGPoint(x: size.width / 2, y: max(30, size.height * 0.05)) }
+
+    /// 登山道：崖のすぐ上の左のふもとから、右・左と 3 回折り返して頂上へ
     var trail: [CGPoint] {
         let w = size.width
-        let bottom = cliffTop - 6
-        let top = max(34, size.height * 0.07) + 14
-        let turns = 5
-        var pts: [CGPoint] = []
-        for i in 0...turns {
-            let t = CGFloat(i) / CGFloat(turns)
-            let y = bottom - (bottom - top) * t
-            // 山の幅は上ほど狭い
-            let half = (w * 0.36) * (1 - t * 0.85)
-            let x = w / 2 + (i.isMultiple(of: 2) ? -half : half) * (i == turns ? 0 : 1)
-            pts.append(CGPoint(x: x, y: y))
-        }
-        return pts
+        let bottom = cliffTop - 8
+        let top = peak.y + 12
+        let ys: [CGFloat] = [0, 0.3, 0.58, 0.82, 1].map { bottom - (bottom - top) * $0 }
+        let xs: [CGFloat] = [w * 0.16, w * 0.78, w * 0.3, w * 0.62, w / 2]
+        return zip(xs, ys).map { CGPoint(x: $0, y: $1) }
     }
 
     /// 道の上の位置（0〜1）
@@ -100,7 +95,7 @@ struct MountainBackdrop: View, Equatable {
             far.closeSubpath()
             ctx.fill(far, with: .color(Theme.farRidge))
             // 本の山
-            let peak = CGPoint(x: w / 2, y: max(34, h * 0.07))
+            let peak = CGPoint(x: w / 2, y: max(30, h * 0.05))
             var m = Path()
             m.move(to: CGPoint(x: -10, y: h))
             m.addLine(to: CGPoint(x: w * 0.04, y: h * 0.62))
@@ -132,16 +127,6 @@ struct MountainBackdrop: View, Equatable {
             shade.addLine(to: CGPoint(x: w * 0.53, y: h * 0.3))
             shade.closeSubpath()
             ctx.fill(shade, with: .color(Theme.snowShade.opacity(0.55)))
-            // 岩の筋
-            for (a, b) in [(CGPoint(x: w * 0.33, y: h * 0.26), CGPoint(x: w * 0.38, y: h * 0.34)),
-                           (CGPoint(x: w * 0.66, y: h * 0.24), CGPoint(x: w * 0.62, y: h * 0.33)),
-                           (CGPoint(x: w * 0.16, y: h * 0.5), CGPoint(x: w * 0.22, y: h * 0.56)),
-                           (CGPoint(x: w * 0.86, y: h * 0.45), CGPoint(x: w * 0.8, y: h * 0.52))] {
-                var r = Path()
-                r.move(to: a)
-                r.addLine(to: b)
-                ctx.stroke(r, with: .color(Theme.rock.opacity(0.45)), style: StrokeStyle(lineWidth: 2.5, lineCap: .round))
-            }
             // 登山道（点線）
             var trailPath = Path()
             trailPath.addLines(trail)
@@ -252,13 +237,13 @@ struct WoodCard: View {
         ZStack(alignment: .top) {
             RoundedRectangle(cornerRadius: r, style: .continuous)
                 .fill(faceUp ? AnyShapeStyle(LinearGradient(colors: [Theme.woodLight, Theme.wood], startPoint: .top, endPoint: .bottom))
-                             : AnyShapeStyle(LinearGradient(colors: [Color(hex: 0x925C36), Theme.woodBack], startPoint: .top, endPoint: .bottom)))
+                             : AnyShapeStyle(LinearGradient(colors: [Color(hex: 0xC39468), Color(hex: 0xA3734A)], startPoint: .top, endPoint: .bottom)))
             WoodGrain(lines: 5)
-                .stroke((faceUp ? Theme.grain : Color(hex: 0x5E3820)).opacity(0.55), lineWidth: 1)
+                .stroke((faceUp ? Theme.grain : Color(hex: 0x8A5C36)).opacity(0.55), lineWidth: 1)
                 .clipShape(RoundedRectangle(cornerRadius: r, style: .continuous))
             // 札をさげる穴
             Circle()
-                .fill(faceUp ? Theme.woodDark.opacity(0.7) : Color(hex: 0x4A2C18))
+                .fill(faceUp ? Theme.woodDark.opacity(0.7) : Color(hex: 0x6E4628))
                 .frame(width: width * 0.12, height: width * 0.12)
                 .padding(.top, width * 0.07)
             if faceUp {
@@ -274,8 +259,13 @@ struct WoodCard: View {
                     .frame(width: width * 0.42, height: width * 0.2)
                     .padding(.top, h * 0.72)
             } else {
+                // 段に積もった雪
+                SnowCap()
+                    .fill(Theme.snow)
+                    .frame(width: width, height: width * 0.22)
+                    .clipShape(UnevenRoundedRectangle(topLeadingRadius: r, topTrailingRadius: r, style: .continuous))
                 MountainMark()
-                    .stroke(Theme.woodLight.opacity(0.6), lineWidth: 1.5)
+                    .stroke(Theme.woodLight.opacity(0.7), lineWidth: 1.5)
                     .frame(width: width * 0.5, height: width * 0.3)
                     .padding(.top, h * 0.36)
             }
@@ -294,6 +284,25 @@ struct WoodCard: View {
                 .stroke(playable ? Theme.dawn : Theme.woodBack.opacity(0.8), lineWidth: playable ? 3 : 1.2)
         )
         .shadow(color: Theme.woodBack.opacity(0.35), radius: 0, x: 0, y: 2)
+    }
+}
+
+/// 札の上に積もった雪（下のふちが波）
+struct SnowCap: Shape {
+    func path(in rect: CGRect) -> Path {
+        var p = Path()
+        p.move(to: CGPoint(x: rect.minX, y: rect.minY))
+        p.addLine(to: CGPoint(x: rect.maxX, y: rect.minY))
+        p.addLine(to: CGPoint(x: rect.maxX, y: rect.maxY * 0.7))
+        let n = 4
+        for i in (0..<n).reversed() {
+            let x0 = rect.minX + rect.width * CGFloat(i) / CGFloat(n)
+            let x1 = rect.minX + rect.width * CGFloat(i + 1) / CGFloat(n)
+            p.addQuadCurve(to: CGPoint(x: x0, y: rect.maxY * 0.7),
+                           control: CGPoint(x: (x0 + x1) / 2, y: rect.maxY * (i.isMultiple(of: 2) ? 1.25 : 1.05)))
+        }
+        p.closeSubpath()
+        return p
     }
 }
 
