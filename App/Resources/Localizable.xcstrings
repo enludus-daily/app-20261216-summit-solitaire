@@ -1,42 +1,1072 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ で買う（1 回だけ）": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Buy for %@ (one time)"
           }
         }
       }
     },
-    "リセット": {
+    "1 つ違いで、つなげて登る": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Chain cards one up or down"
           }
         }
       }
     },
-    "1 たす": {
+    "1 山に 1 回": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "Once per peak"
           }
         }
       }
     },
-    "回数 %lld": {
+    "11〜30 は Pro": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "11–30 are Pro"
+          }
+        }
+      }
+    },
+    "30 の山": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 Peaks"
+          }
+        }
+      }
+    },
+    "Pro について": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Pro"
+          }
+        }
+      }
+    },
+    "Pro をもどしました。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro restored."
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "¥480 で買う（1 回だけ）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy for ¥480 (one time)"
+          }
+        }
+      }
+    },
+    "あと %lld 手": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In %lld"
+          }
+        }
+      }
+    },
+    "あと 20 の山（11〜30）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 more peaks (11–30)"
+          }
+        }
+      }
+    },
+    "いちばんの連続": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best chain"
+          }
+        }
+      }
+    },
+    "いまは App Store につながりません。少しあとでもう一度。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the App Store right now. Please try again soon."
+          }
+        }
+      }
+    },
+    "お試し 1 回": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 free try"
+          }
+        }
+      }
+    },
+    "きょうの天気の札": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's sky cards"
+          }
+        }
+      }
+    },
+    "ここまで %lld m。同じ配りで、もう一度登れます（減点なし）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You made it to %lld m. Try the same deal again — no penalty."
+          }
+        }
+      }
+    },
+    "こつ：吹雪や霧が来る前に、そこにある札を先に取る。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tip: before fog or a blizzard rolls in, take the cards it will cover."
+          }
+        }
+      }
+    },
+    "この山は使った": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used here"
+          }
+        }
+      }
+    },
+    "これまでに登った高さ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total climbed"
+          }
+        }
+      }
+    },
+    "すみれ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violet"
+          }
+        }
+      }
+    },
+    "つぎへ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "とばす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "どの札も取れる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every card is open"
+          }
+        }
+      }
+    },
+    "はじめの案内をもう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the intro again"
+          }
+        }
+      }
+    },
+    "ほか": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More"
+          }
+        }
+      }
+    },
+    "めくらずに続けると、5 枚目から 1 歩 2 段、10 枚目から 3 段。山札をめくると体力が 1 減る。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep a chain going without drawing: from the 5th card each step climbs 2, from the 10th it climbs 3. Drawing from the deck costs 1 stamina."
+          }
+        }
+      }
+    },
+    "めくる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draw"
+          }
+        }
+      }
+    },
+    "もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Again"
+          }
+        }
+      }
+    },
+    "もう一度登る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Climb again"
+          }
+        }
+      }
+    },
+    "もっと高い山へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Higher peaks await"
+          }
+        }
+      }
+    },
+    "もどす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "もどす（1 山に 1 回）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo (once per peak)"
+          }
+        }
+      }
+    },
+    "もどせる購入は見つかりませんでした。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases to restore."
+          }
+        }
+      }
+    },
+    "もどる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "ソリティア": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solitaire"
+          }
+        }
+      }
+    },
+    "上着の色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jacket color"
+          }
+        }
+      }
+    },
+    "上着の色 4 つ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 jacket colors"
+          }
+        }
+      }
+    },
+    "下から %lld 段目が凍って取れない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ledge %lld (from the bottom) is frozen"
+          }
+        }
+      }
+    },
+    "今日の山": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Peak"
+          }
+        }
+      }
+    },
+    "今日の山と 1〜10 の山は、ずっと無料。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Peak and peaks 1–10 are free forever."
+          }
+        }
+      }
+    },
+    "伏せた札": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face-down card"
+          }
+        }
+      }
+    },
+    "休まず": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pushed on"
+          }
+        }
+      }
+    },
+    "休まずに頂上へ着くと星 3。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reach the top without resting for 3 stars."
+          }
+        }
+      }
+    },
+    "休む": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rest"
+          }
+        }
+      }
+    },
+    "休むと体力が満タンになるが、日が傾いて山札が 3 枚減る。休んだ山は星 3 にならない。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resting refills your stamina, but the sun sinks and you lose 3 deck cards. A rested climb can't earn 3 stars."
+          }
+        }
+      }
+    },
+    "休んだ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rested"
+          }
+        }
+      }
+    },
+    "体力": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stamina"
+          }
+        }
+      }
+    },
+    "体力 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stamina %lld"
+          }
+        }
+      }
+    },
+    "体力 %lld → %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stamina %lld → %lld"
+          }
+        }
+      }
+    },
+    "体力が少なく、頂上が高い山。天気を読まないと届かない山もある。どの山も、解き手で星 3 の手順があると確かめてある。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Less stamina, higher summits, and peaks you can only top by reading the sky. Every one is verified by a solver to have a 3-star route."
+          }
+        }
+      }
+    },
+    "体力を半分残すと星 2、休まずに着けば星 3。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep half your stamina for 2 stars; skip the hut for 3."
+          }
+        }
+      }
+    },
+    "力尽きた": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Out of steam"
+          }
+        }
+      }
+    },
+    "効果音": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects"
+          }
+        }
+      }
+    },
+    "取りまちがえた札・めくった山札を 1 手もどせる。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take back one card or one draw."
+          }
+        }
+      }
+    },
+    "右半分の札が雲に隠れる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clouds cover the right half"
+          }
+        }
+      }
+    },
+    "吹雪（%lld 段目）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blizzard (ledge %lld)"
+          }
+        }
+      }
+    },
+    "富士山 %@ 個ぶん": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@× Mt. Fuji"
+          }
+        }
+      }
+    },
+    "山吹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold"
+          }
+        }
+      }
+    },
+    "山小屋": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hut"
+          }
+        }
+      }
+    },
+    "山小屋に着いた": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You reached the hut"
+          }
+        }
+      }
+    },
+    "左半分の札が雲に隠れる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clouds cover the left half"
+          }
+        }
+      }
+    },
+    "手元": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hand"
+          }
+        }
+      }
+    },
+    "手元の札 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hand card %@"
+          }
+        }
+      }
+    },
+    "手元の札より 1 つ上か下の札をタップ。K と A もつながる。取るたびに登山者が登る。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a card one higher or lower than your hand card. K and A connect too. Every card you take moves your climber up."
+          }
+        }
+      }
+    },
+    "承認を待っています。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval."
+          }
+        }
+      }
+    },
+    "振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "星": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars"
+          }
+        }
+      }
+    },
+    "星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stars"
+          }
+        }
+      }
+    },
+    "星 3 をねらう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go for 3 stars"
+          }
+        }
+      }
+    },
+    "晴れ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "最初の山へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start climbing"
+          }
+        }
+      }
+    },
+    "橙": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orange"
+          }
+        }
+      }
+    },
+    "橙のほかに、赤・青緑・すみれ・山吹。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red, teal, violet and gold, on top of orange."
+          }
+        }
+      }
+    },
+    "次の天気の予報を見せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the next sky card"
+          }
+        }
+      }
+    },
+    "次の山へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next peak"
+          }
+        }
+      }
+    },
+    "次は %lld 段": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next: +%lld"
+          }
+        }
+      }
+    },
+    "残り %lld・体力 −1": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld left · −1 stamina"
+          }
+        }
+      }
+    },
+    "消すと、いまの天気だけを見て登ります（上級者向け）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off to climb with only the current sky (for experts)."
+          }
+        }
+      }
+    },
+    "登った・もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Climbed · again"
+          }
+        }
+      }
+    },
+    "登る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Climb"
+          }
+        }
+      }
+    },
+    "空の札を読む": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the sky cards"
+          }
+        }
+      }
+    },
+    "第 %lld 山": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peak %lld"
+          }
+        }
+      }
+    },
+    "第 %lld 山 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peak %lld, %@"
+          }
+        }
+      }
+    },
+    "第 %lld 山・%@ m": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peak %lld · %@ m"
+          }
+        }
+      }
+    },
+    "結果を共有": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share result"
+          }
+        }
+      }
+    },
+    "続けるほど、足が速い": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longer chains, bigger steps"
+          }
+        }
+      }
+    },
+    "見え方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display"
+          }
+        }
+      }
+    },
+    "記録は、この iPhone の中だけに保存します。外へ送りません。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records stay on this iPhone. Nothing is sent anywhere."
+          }
+        }
+      }
+    },
+    "設定": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "買い切り。月ごとの支払いはありません。家族で共有できます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase. No subscription. Family Sharing supported."
+          }
+        }
+      }
+    },
+    "買えませんでした。もう一度お試しください。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The purchase didn't go through. Please try again."
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Purchases"
+          }
+        }
+      }
+    },
+    "赤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red"
+          }
+        }
+      }
+    },
+    "連続 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain %lld"
+          }
+        }
+      }
+    },
+    "連続 %lld 日": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld-day streak"
+          }
+        }
+      }
+    },
+    "進む": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Push on"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "雪山のぼり": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summit"
+          }
+        }
+      }
+    },
+    "雪山のぼりソリティア Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summit Solitaire Pro"
+          }
+        }
+      }
+    },
+    "雪山のぼりソリティア：%@ %lld m %@・いちばんの連続 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summit Solitaire: %@ %lld m %@ · best chain %lld"
+          }
+        }
+      }
+    },
+    "霧は半分の札を隠し、吹雪は 1 段を凍らせる。次の天気が見えるので、隠れる札を先に取ろう。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fog hides half the cliff; a blizzard freezes one ledge. You can see the next sky card, so take the cards that are about to vanish."
+          }
+        }
+      }
+    },
+    "霧（右）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fog (right)"
+          }
+        }
+      }
+    },
+    "霧（左）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fog (left)"
+          }
+        }
+      }
+    },
+    "青緑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teal"
+          }
+        }
+      }
+    },
+    "音と振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound & haptics"
+          }
+        }
+      }
+    },
+    "頂上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summits"
+          }
+        }
+      }
+    },
+    "頂上！": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summit!"
           }
         }
       }

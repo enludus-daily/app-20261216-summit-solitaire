@@ -1,0 +1,21 @@
+{
+  "identifier" : "B3E1C0DE-0038-4BE1-A000-000000000038",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "480",
+      "familyShareable" : true,
+      "internalID" : "6743200038",
+      "localizations" : [
+        { "description" : "20 山の追加・もどす・上着の色 4 つ", "displayName" : "雪山のぼりソリティア Pro", "locale" : "ja" },
+        { "description" : "20 more peaks, undo, 4 jacket colors", "displayName" : "Summit Solitaire Pro", "locale" : "en_US" }
+      ],
+      "productID" : "com.enludus.daily.038.pro",
+      "referenceName" : "Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false, "_locale" : "ja", "_storefront" : "JPN", "_storeKitErrors" : [] },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}

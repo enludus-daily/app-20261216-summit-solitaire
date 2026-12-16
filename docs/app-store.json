@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
-  "supportUrl": "https://github.com/enludus-daily/__REPO__/issues",
-  "privacyPolicyUrl": "https://github.com/enludus-daily/__REPO__/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "name": "雪山のぼりソリティア",
+  "subtitle": "1 つ違いの札をつないで頂上へ",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "ENTERTAINMENT",
+  "supportUrl": "https://github.com/enludus-daily/app-20261216-summit-solitaire/issues",
+  "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261216-summit-solitaire/blob/main/PRIVACY.md",
+  "keywords": "ソリティア,カード,トランプ,登山,雪山,パズル,ひとり遊び,頭の体操,天気,脳トレ,毎日,オフライン",
+  "promotionalText": "手元の札と 1 つ違いの木札をつないで、朝焼けの雪山を登る。霧と吹雪の予報を読み、隠れる札を先に取ろう。毎日かわる今日の山も。",
+  "description": "朝焼けの雪山を、山小屋の木札をつないで登るカードゲームです。\n\n■ 遊び方\n・崖に並んだ木札のうち、手元の札より 1 つ上か下の数をタップしてつなぎます（K と A もつながります）\n・つなぐたびに登山者が登ります。めくらずに続けると、5 枚目から 1 歩 2 段、10 枚目から 3 段\n・つながらないときは山札をめくります。めくるたびに体力が 1 減り、0 でつなぐ札もなければ力尽きます（同じ配りで何度でもやり直せます）\n\n■ 空の札を読む\n4 手ごとに天気がかわります。霧は半分の札を雲で隠し、吹雪はある段を凍らせます。次の天気とあと何手かが見えるので、隠れる札を先に取りましょう。\n\n■ 山小屋\n途中の山小屋で、休むか進むかを選べます。休むと体力が満タンになりますが、日が傾いて山札が 3 枚減ります。\n\n■ 星\n頂上で 1 つ、体力を半分残して 2 つ、休まずに着けば 3 つ。どの山も、星 3 の手順があることを確かめてあります。\n\n■ 中身\n・30 の山（1〜10 は無料）\n・毎日かわる「今日の山」と、続けた日数\n・登った標高の合計と「富士山 何個ぶん」\n\n■ Pro（買い切り ¥480）\n・11〜30 の 20 山\n・もどす（1 山に 1 回）\n・登山者の上着の色 4 つ\n購入の復元に対応しています。\n\n記録はこの iPhone の中だけに保存し、外へ送りません。広告・ログインはありません。",
+  "whatToTest": "ホームの「次の山へ」から第 1 山を登ってください。手元の札と 1 つ違いの札（紅い縁）をタップ、つながらなければ下の「めくる」。山小屋で「休む／進む」、頂上で星。第 2 山以降は霧・吹雪の空の札が出ます。もどすは 1 回だけ無料で試せます。Pro の購入と復元（設定 > Pro について）も確かめてください。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Summit Solitaire",
+    "subtitle": "Chain cards, climb the peak",
+    "keywords": "solitaire,card,cards,patience,climb,mountain,snow,puzzle,brain,daily,offline,relaxing",
+    "promotionalText": "Chain wooden cards one up or down to climb a snowy peak at dawn. Read the coming fog and blizzards, and take the cards before they vanish. A new peak every day.",
+    "description": "Climb a snowy mountain at dawn by chaining the wooden cards of a mountain hut.\n\nHOW TO PLAY\n• Tap a card on the cliff that is one higher or lower than your hand card (K and A connect too)\n• Every card you take moves your climber up. Keep a chain going and from the 5th card each step climbs 2, from the 10th it climbs 3\n• No match? Draw from the deck — it costs 1 stamina. Run out with nothing to play and you're out of steam (retry the same deal any time, no penalty)\n\nREAD THE SKY\nEvery 4 moves a new sky card turns. Fog hides half the cliff; a blizzard freezes a whole ledge. You can see the next sky card and how soon it arrives — take the cards that are about to vanish.\n\nTHE HUT\nHalfway up you reach a hut. Rest to refill your stamina, but the sun sinks and you lose 3 deck cards. Or push on.\n\nSTARS\n1 for the summit, 2 if you keep half your stamina, 3 if you never rest. Every peak is solver-verified to have a 3-star route.\n\nINSIDE\n• 30 peaks (1–10 free)\n• Today's Peak, a new deal every day, with your streak\n• Total meters climbed, counted in Mt. Fuji heights\n\nPRO (one-time purchase)\n• 20 more peaks (11–30)\n• Undo (once per peak)\n• 4 jacket colors\nRestore Purchases supported.\n\nYour records stay on this iPhone. No ads, no account."
   }
 }

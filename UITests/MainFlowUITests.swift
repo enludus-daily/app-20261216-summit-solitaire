@@ -13,10 +13,26 @@ enum MainFlow {
     static let launchArguments: [String] = ["-uiTestFresh"]
 
     /// 1 操作ずつ。各操作のあとに撮る。
+    /// ホーム → 第 1 山：手元 4 → 3 → 4 とつなぐ → 山札を 2 回めくる → J → Q → もどす → Q をもう一度
+    /// → 10 → Q → めくる → 5 → 山小屋で「進む」→ 続けて登る
     static let steps: [Step] = [
-        .tap("main.increment"),
-        .tap("main.increment"),
-        .tap("main.reset"),
+        .wait(1.0),
+        .tap("main.play"),
+        .tap("card.2"),
+        .tap("card.4"),
+        .tap("main.flip"),
+        .tap("main.flip"),
+        .tap("card.1"),
+        .tap("card.8"),
+        .tap("main.undo"),
+        .tap("card.8"),
+        .tap("card.6"),
+        .tap("card.0"),
+        .tap("main.flip"),
+        .tap("card.3"),
+        .tap("main.hut.go"),
+        .tap("card.10"),
+        .tap("main.flip"),
     ]
 }
 

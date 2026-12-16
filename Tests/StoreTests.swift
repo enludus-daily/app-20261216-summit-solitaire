@@ -1,8 +1,8 @@
 import Testing
-@testable import DailyApp
+@testable import SummitSolitaire
 
 struct EntitlementsTests {
-    let bundle = "com.enludus.daily.template"
+    let bundle = "com.enludus.daily.template"  // 決まりのテストなので、テンプレートの名前のまま
 
     @Test func productIDsFollowTheBundleID() {
         #expect(ProductID.pro(bundleID: bundle) == "com.enludus.daily.template.pro")
