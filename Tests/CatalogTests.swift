@@ -23,7 +23,7 @@ struct CatalogTests {
         var c = Climb(stage: stage)
         for m in stage.solution {
             let ok1 = c.apply(m)
-            #expect(ok1, "第 \(id) 山の手順 \(m) が通らない"))
+            #expect(ok1, "第 \(id) 山の手順 \(m) が通らない")
         }
         #expect(c.reachedSummit)
         #expect(c.stars == 3)

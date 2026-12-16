@@ -32,7 +32,7 @@ struct RulesTests {
         var heights: [Int] = []
         for k in 0..<7 {
             let ok1 = c.apply(.take(k))
-            #expect(ok1))
+            #expect(ok1)
             heights.append(c.state.height)
         }
         // 1・1・1・1・2・2・2 段
@@ -69,16 +69,16 @@ struct RulesTests {
         c.apply(.take(0))
         #expect(c.state.combo == 1)
         let ok2 = c.apply(.flip)
-        #expect(ok2))
+        #expect(ok2)
         #expect(c.state.stamina == 1)
         #expect(c.state.combo == 0)
         #expect(c.state.waste == 9)
         let ok3 = c.apply(.flip)
-        #expect(ok3))
+        #expect(ok3)
         #expect(c.state.stamina == 0)
         #expect(!c.canFlip)
         let ok4 = c.apply(.flip)
-        #expect(!ok4))
+        #expect(!ok4)
     }
 
     @Test func outOfStaminaWithNoLinkIsExhausted() {
@@ -148,7 +148,7 @@ struct RulesTests {
         #expect(went.state.stamina == 3)
         #expect(!went.atHut)
         let ok5 = went.apply(.take(3))
-        #expect(ok5))
+        #expect(ok5)
     }
 
     @Test func starsCountSummitHalfStaminaAndNoRest() {
