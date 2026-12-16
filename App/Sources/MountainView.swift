@@ -78,7 +78,7 @@ struct MountainBackdrop: View, Equatable {
     let trail: [CGPoint]
     let hutPoint: CGPoint
 
-    static func == (a: Self, b: Self) -> Bool { a.size == b.size && a.hutPoint == b.hutPoint }
+    nonisolated static func == (a: Self, b: Self) -> Bool { a.size == b.size && a.hutPoint == b.hutPoint }
 
     var body: some View {
         Canvas { ctx, size in
