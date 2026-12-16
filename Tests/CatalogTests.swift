@@ -94,8 +94,10 @@ struct CatalogTests {
 struct ProgressTests {
     @Test func recordingKeepsTheBestStarsAndAddsAltitude() {
         var p = Progress()
-        #expect(p.record(stageID: 1, isDaily: false, stars: 2, climbedSteps: 14, combo: 6, day: 10))
-        #expect(!p.record(stageID: 1, isDaily: false, stars: 1, climbedSteps: 14, combo: 3, day: 10))
+        let first = p.record(stageID: 1, isDaily: false, stars: 2, climbedSteps: 14, combo: 6, day: 10)
+        let worse = p.record(stageID: 1, isDaily: false, stars: 1, climbedSteps: 14, combo: 3, day: 10)
+        #expect(first)
+        #expect(!worse)
         #expect(p.best[1] == 2)
         #expect(p.climbedMeters == 2_800)
         #expect(p.bestCombo == 6)
